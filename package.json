@@ -51,7 +51,7 @@
     "@angular/platform-browser": "^22.3.4",
     "@angular/platform-browser-dynamic": "^22.3.4",
     "@angular/router": "^22.3.4",
-    "highlight.js": "^11.12.0",
+    "highlight.js": "^11.13.0",
     "rxjs": "~7.8.2",
     "tslib": "^2.9.1"
   },
